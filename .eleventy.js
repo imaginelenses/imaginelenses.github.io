@@ -150,6 +150,7 @@ module.exports = (config) => {
 
     // Icons
     config.addPassthroughCopy('./src/media/icons')
+    config.addPassthroughCopy('./src/media/projects')
     
     // CNAME
     config.addPassthroughCopy('./src/CNAME')

@@ -57,6 +57,24 @@ iframe {
     margin-bottom: 1px;
 }
 
+.projectDemoFrame {
+    width: min(95vw, 575px);
+    aspect-ratio: 2 / 3;
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--boxShadow);
+}
+
+.projectDemo {
+    --projectDemoScale: 1.01;
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform: scale(var(--projectDemoScale));
+}
+
 @media only screen and (max-width: 600px) {
     iframe {
         --iframeWidth: 95vw;
